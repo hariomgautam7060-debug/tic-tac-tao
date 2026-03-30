@@ -1,0 +1,85 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(92, 92, 223);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* container for the whole game */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  background-color: wheat;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* title */
+.container h1 {
+  margin-bottom: 15px;
+  font-size: 2rem;
+  color: #333;
+  text-transform: capitalize;
+}
+
+/* game board */
+#block {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  grid-template-rows: repeat(3, 120px);
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.cell {
+  background-color: white;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 4rem;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cell:hover {
+  background-color: #f2f2f2;
+}
+
+/* reset button */
+button {
+  background-color: rgb(28, 172, 28);
+  font-size: 18px;
+  padding: 8px 20px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: rgb(20, 140, 20);
+}
+
+/* winner text */
+.winner {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #222;
+  min-height: 28px; /* jagah reserve rahe even if no text */
+}
